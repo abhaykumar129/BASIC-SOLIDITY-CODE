@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "createSimplestorageContract",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "simpleStorage",
+				"outputs": [
+					{
+						"internalType": "contract SimpleStorage",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Storage Factory 02/02-03/03/StorageFactory.sol": "StorageFactory"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Storage Factory 02/02-03/03/StorageFactory.sol": {
+			"keccak256": "0x8a580975caa40f433eae44a2343609782711d37795e96f01660a1c698e78d14e",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://f8c41e86d5b92752c9ffb3fcef6cfa3cb39134c3de6c2c9a0b2c1e9e6dc4af95",
+				"dweb:/ipfs/QmT9dqG7njDyWDLRksF3nxRiDmbwwQbHXjWwiiSZHaiTSa"
+			]
+		}
+	},
+	"version": 1
+}

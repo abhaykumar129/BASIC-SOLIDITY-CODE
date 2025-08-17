@@ -1,0 +1,53 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "createSimplestorageContract",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"02/StorageFactory.sol": "StorageFactory"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"02/StorageFactory.sol": {
+			"keccak256": "0xcbf878d17c85f4392509d5e6b6ccc74e332077511e67b4f90942ecb056e53dc3",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://aecdc072be2255db25685f598161360745919624d5e1297b957cec00a35148d5",
+				"dweb:/ipfs/QmYcY1k23pDSaVaTkvzGFziwmuRgRj8yoCj8gnQiJgRBse"
+			]
+		}
+	},
+	"version": 1
+}
